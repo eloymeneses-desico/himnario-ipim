@@ -1,0 +1,5 @@
+{
+  "name": "Himnario IPIM",
+  "description": "Aplicación oficial del Himnario de la Iglesia Presbiteriana Independiente de México, con letras, búsqueda y gestión de favoritos.",
+  "requestFramePermissions": []
+}
